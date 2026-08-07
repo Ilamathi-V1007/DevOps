@@ -1,0 +1,1 @@
+{"features": ["Pclass", "Sex", "Age", "SibSp", "Parch", "Fare", "Embarked"], "sex_map": {"male": 0, "female": 1}, "embarked_map": {"S": 0, "C": 1, "Q": 2}}

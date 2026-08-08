@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [main]
 
+defaults:
+  run:
+    working-directory: Lab_05
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -50,7 +54,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: metrics
-          path: metrics.json
+          path: Lab_05/metrics.json
 
   deploy_to_huggingface:
     needs: train_and_evaluate

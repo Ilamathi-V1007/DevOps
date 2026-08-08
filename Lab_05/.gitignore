@@ -1,0 +1,9 @@
+data/
+model.pkl
+metrics.json
+README_model_card.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

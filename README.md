@@ -78,6 +78,4 @@ Automates the full train → evaluate → deploy loop as a GitHub Actions pipeli
 
 ---
 
-## 🛠️ General Notes
 
-- GitHub Actions workflow files must live at the repo root (`.github/workflows/`), not inside an individual lab folder — Lab_05's workflow uses `working-directory: Lab_05` to run pipeline scripts from its subfolder while keeping the workflow file itself at the root.
